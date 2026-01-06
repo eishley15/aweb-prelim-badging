@@ -1,0 +1,66 @@
+<div class="bg-[url(https://viewboston.com/wp-content/uploads/2023/05/View-Boston-Thumbnail-Image.jpg)] bg-cover">
+  <div class="bg-black/50">
+    <div class="relative isolate pt-14 lg:px-8">
+      <div class="mx-auto max-w-6xl py-32 sm:py-48 lg:py-56">
+        <div class="text-center">
+          <h1 class="text-white text-5xl font-semibold tracking-tight text-balance text-gray-900 sm:text-7xl">Our Partners</h1>
+          <h1 class= "text-white mt-8 text-2xl font-semibold text-pretty text-gray-900 sm:text-2xl">You can achieve a very impressive effect by using our animated navbar, which is transparent on start, and change the color after the scroll.</h1>
+          <button class="text-white mt-8 text-xl font-medium border-2 box-border border border-white rounded-md px-6 py-2 text-pretty text-gray-900 sm:text-xl  ">Become a Sponsor</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="bg-white">
+  <div class="relative isolate pt-8 lg:px-8">
+    <div class="mx-auto">
+      <div class="text-center">
+        <h1 class="text-4xl font-semibold tracking-tight text-balance text-gray-900 sm:text-4xl">Below are our Corporate Partners</h1>
+      </div>
+      <div>
+        <div class="relative overflow-x-auto bg-neutral-primary-soft shadow-xs rounded-base border border-default my-10">
+            <table class="w-full text-sm text-left rtl:text-right text-body">
+                <thead class="bg-neutral-secondary-soft border-b border-default">
+                    <tr>
+                        <th scope="col" class="px-6 py-3 font-bold">
+                            Company
+                        </th>
+                        <th scope="col" class="px-6 py-3 font-bold">
+                            Trademark
+                        </th>
+                        <th scope="col" class="px-6 py-3 font-bold">
+                            Sponsorship
+                        </th>
+                        <th scope="col" class="px-6 py-3 font-bold">
+                            Go to website
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                  @for (item of partners; track $index) {
+                    <tr class="odd:bg-neutral-primary even:bg-neutral-secondary-soft border-b border-default">
+                        <th scope="row" class="px-6 py-4 font-medium text-heading whitespace-nowrap">
+                            {{item.company}}
+                        </th>
+                        <td class="px-6 py-4">
+                            <img [src]="item.trademark" alt="" style="height: 150px;">
+                        </td>
+                        <td class="px-6 py-4">
+                            {{item.sponsorship}}
+                        </td>
+                        <td class="px-6 py-4">
+                            <a [href]="item.website" target="_blank" class="font-medium text-blue-400 text-fg-brand hover:underline">View Website</a>
+                        </td>
+                    </tr>
+                  }
+                </tbody>
+            </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+</div>
+

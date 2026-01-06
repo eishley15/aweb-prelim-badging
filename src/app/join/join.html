@@ -1,0 +1,83 @@
+<div class="bg-[url(https://121clicks.com/wp-content/uploads/2024/09/best-top-travel-landscape-photography-featured2.jpg)] bg-cover">
+  <div class="bg-black/50">
+    <div class="relative isolate pt-14 lg:px-8">
+      <div class="mx-auto max-w-6xl py-32 sm:py-48 lg:py-56">
+        <div class="text-center">
+          <h1 class="text-white text-5xl font-semibold tracking-tight text-balance text-gray-900 sm:text-7xl">Join Our Mailing List!</h1>
+          <h1 class= "text-white mt-8 text-2xl font-semibold text-pretty text-gray-900 sm:text-2xl">Join and meet thousands academicians around the globe and stay updated!</h1>
+          <button class="text-white mt-8 text-xl font-medium border-2 box-border border border-white rounded-md px-6 py-2 text-pretty text-gray-900 sm:text-xl  ">Click here to JOIN!</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div>
+  <div class="max-w-4xl mx-auto p-6 bg-white">
+  <h2 class="text-lg font-semibold text-gray-900 mb-4">
+    Fill the form below:
+  </h2>
+
+  <div class="border-t pt-4 space-y-4">
+    <div class="flex flex-wrap items-center gap-4">
+      <label class="text-sm text-gray-700 w-24">Firstname:</label>
+      <input
+        type="text"
+        [(ngModel)]="firstName"
+        class="flex-1 rounded border border-gray-300 px-3 py-1.5 text-sm
+               focus:outline-none focus:ring-2 focus:ring-indigo-500"
+      />
+
+      <label class="text-sm text-gray-700 w-24">Lastname:</label>
+      <input
+        type="text"
+        [(ngModel)]="lastName"
+        class="flex-1 rounded border border-gray-300 px-3 py-1.5 text-sm
+               focus:outline-none focus:ring-2 focus:ring-indigo-500"
+      />
+    </div>
+
+    <div class="flex items-center gap-4">
+      <span class="text-sm text-gray-700 w-24">Fullname:</span>
+      <span class="text-sm text-gray-900 font-medium">
+        {{ firstName }} {{ lastName }}
+      </span>
+    </div>
+
+    <div class="flex items-center gap-4">
+      <label class="text-sm text-gray-700 w-24">Enter Email Address:</label>
+      <input
+        type="email"
+        [(ngModel)]="email"
+        class="flex-1 rounded border border-gray-300 px-3 py-1.5 text-sm
+               focus:outline-none focus:ring-2 focus:ring-indigo-500"
+      />
+    </div>
+
+    <div class="flex items-center gap-4">
+      <span class="text-sm text-gray-700 w-24">Email:</span>
+      <span class="text-sm text-gray-900 font-medium">
+        {{ email }}
+      </span>
+    </div>
+
+    <div class="flex items-center gap-4">
+      <label class="text-sm text-gray-700 w-24">
+        Enter Institution/Affiliation:
+      </label>
+      <input
+        type="text"
+        [(ngModel)]="institution"
+        class="flex-1 rounded border border-gray-300 px-3 py-1.5 text-sm
+               focus:outline-none focus:ring-2 focus:ring-indigo-500"
+      />
+    </div>
+
+    <div class="flex items-center gap-4">
+      <span class="text-sm text-gray-700 w-24">Academic Institution:</span>
+      <span class="text-sm text-gray-900 font-medium">
+        {{ institution }}
+      </span>
+    </div>
+  </div>
+</div>
+</div>
